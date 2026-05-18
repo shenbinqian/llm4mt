@@ -2,7 +2,7 @@
 
 This repository contains the code and data for our paper "Why do Large Language Models Fail in Low-resource Translation? Unraveling the Token Dynamics of Large Language Models for Machine Translation", which will be presented at [EAMT 2026](https://eamt2026.org/). 
 
-The paper systematically analyze failure modes of LLMs and unveils that the lower token activation rate (TAR) is strongly associated with poorer translation performance. Reasoning LLMs tend to generate more tokens when translating into low-TAR languages, suggesting a compensatory mechanism, although its impact on translation quality varies across models. For more details, see our upcoming paper.
+The paper systematically analyze failure modes of LLMs and unveils that the lower token activation rate (TAR) is strongly associated with poorer translation performance. Reasoning LLMs tend to generate more tokens when translating into low-TAR languages, suggesting a compensatory mechanism, although its impact on translation quality varies across models. For more details, see our [arXiv preprint](https://arxiv.org/abs/2605.07533).
 
 ## Data
 
