@@ -6,9 +6,7 @@ The paper systematically analyze failure modes of LLMs and unveils that the lowe
 
 ## Citation
 
-```
-Shenbin Qian and Yves Scherrer. 2026. Why do Large Language Models Fail in Low-resource Translation? Unraveling the Token Dynamics of Large Language Models for Machine Translation. In Proceedings of the 26th Annual Conference of the European Association for Machine Translation (Volume 1), pages 22–47, Tilburg, The Netherlands. European Association for Machine Translation.
-```
+- Shenbin Qian and Yves Scherrer. 2026. Why do Large Language Models Fail in Low-resource Translation? Unraveling the Token Dynamics of Large Language Models for Machine Translation. In Proceedings of the 26th Annual Conference of the European Association for Machine Translation (Volume 1), pages 22–47, Tilburg, The Netherlands. European Association for Machine Translation.
 
 ### Bibtex
 ```
