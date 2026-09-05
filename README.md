@@ -2,7 +2,54 @@
 
 This repository contains the code and data for our paper "Why do Large Language Models Fail in Low-resource Translation? Unraveling the Token Dynamics of Large Language Models for Machine Translation", which will be presented at [EAMT 2026](https://eamt2026.org/). 
 
-The paper systematically analyze failure modes of LLMs and unveils that the lower token activation rate (TAR) is strongly associated with poorer translation performance. Reasoning LLMs tend to generate more tokens when translating into low-TAR languages, suggesting a compensatory mechanism, although its impact on translation quality varies across models. For more details, see our [arXiv preprint](https://arxiv.org/abs/2605.07533).
+The paper systematically analyze failure modes of LLMs and unveils that the lower token activation rate (TAR) is strongly associated with poorer translation performance. Reasoning LLMs tend to generate more tokens when translating into low-TAR languages, suggesting a compensatory mechanism, although its impact on translation quality varies across models. For more details, see our [paper](https://aclanthology.org/2026.eamt-1.4/).
+
+## Citation
+
+```
+Shenbin Qian and Yves Scherrer. 2026. Why do Large Language Models Fail in Low-resource Translation? Unraveling the Token Dynamics of Large Language Models for Machine Translation. In Proceedings of the 26th Annual Conference of the European Association for Machine Translation (Volume 1), pages 22–47, Tilburg, The Netherlands. European Association for Machine Translation.
+```
+
+### Bibtex
+```
+@inproceedings{qian-scherrer-2026-large,
+    title = "Why do Large Language Models Fail in Low-resource Translation? Unraveling the Token Dynamics of Large Language Models for Machine Translation",
+    author = "Qian, Shenbin  and
+      Scherrer, Yves",
+    editor = "Shterionov, Dimitar  and
+      Vanmassenhove, Eva  and
+      De Sisto, Mirella  and
+      Blain, Fred  and
+      Pourmostafa Roshan Sharami, Javad  and
+      Lepp, Lisa  and
+      Manna, Chiara  and
+      Rescigno, Argentina Anna  and
+      Karakanta, Alina  and
+      Rigouts Terryn, Ayla  and
+      Lardelli, Manuel  and
+      Resende, Natalia  and
+      Murgolo, Elena  and
+      Hackenbuchner, Jani{\c{c}}a  and
+      Zaretskaya, Anna  and
+      Espl{\`a}-Gomis, Miquel  and
+      Etchegoyhen, Thierry  and
+      Gromann, Dagmar  and
+      Bawden, Rachel  and
+      Haddow, Barry  and
+      Szoc, Sara  and
+      Forcada, Mikel  and
+      Moniz, Helena",
+    booktitle = "Proceedings of the 26th Annual Conference of the {E}uropean Association for Machine Translation (Volume 1)",
+    month = jun,
+    year = "2026",
+    address = "Tilburg, The Netherlands",
+    publisher = "European Association for Machine Translation",
+    url = "https://aclanthology.org/2026.eamt-1.4/",
+    pages = "22--47",
+    ISBN = "9789403901411",
+    abstract = "Large Language Models (LLMs) have recently demonstrated strong performance in machine translation (MT). However, most prior work focuses on improving or benchmarking translation quality, offering limited insight into when and why LLM-based translation fails. In this work, we systematically analyze failure modes of LLMs in MT by evaluating 15 models, including four reasoning LLMs, across 22 language pairs (LPs) with varying resource levels. We find that non-English-centric LPs consistently yield lower COMET scores than English-centric pairs. To investigate the underlying causes, we introduce Token Activation Rate (TAR), a metric that captures how effectively a model utilizes language-specific tokens in its vocabulary during generation. We validate TAR as a proxy for language representation using models with known language distributions in the training data, and show that lower TAR is strongly associated with poorer translation performance. Furthermore, reasoning LLMs tend to generate more tokens when translating into low-TAR languages, suggesting a compensatory mechanism, although its impact on translation quality varies across models. Overall, our findings emphasize the importance of token-level dynamics in understanding MT performance of LLMs."
+}
+```
 
 ## Data
 
